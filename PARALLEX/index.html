@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>PARALLEX-Design</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        
+ *{
+    padding: 0;
+    margin: 0
+ }
+ .section{
+    height: 100vh;
+    width: auto;
+      display: flex;  
+    justify-content: center;
+    align-items: center;
+   flex-direction: column;
+   padding: 10px;
+ }
+ .section h2{
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 900;
+    word-spacing: -8px;
+    font-size: 34px;
+    color: rgb(241, 207, 207);
+    text-transform: uppercase;
+ }
+ .section p{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 22px;
+    font-weight: 800;
+    padding-top: 10px;
+    color: cornsilk;
+ }
+.section1{
+    
+    background-image: url("/imgs/4.jpg");
+    background-repeat: no-repeat;
+    background-size: 100% auto;
+    text-align: center;
+    background-attachment: fixed;
+}
+.section2{
+    background-image: url("/imgs/2.jpg");
+    background-repeat: no-repeat;
+    background-size: 100% auto;
+    text-align: center;
+    background-attachment: fixed;
+}
+.section3{
+    background-image: url("/imgs/3.jpg");
+    background-repeat: no-repeat;
+    background-size: 100% auto;
+    text-align: center;
+    background-attachment: fixed;
+}
+.section4{
+    background-image: url("/imgs/1.jpg");
+    background-repeat: no-repeat;
+    background-size: 100% auto;
+    text-align: center;
+    background-attachment: fixed;
+}
+@media (max-width:950px) {
+    .media{
+        background-size: 178vh;
+        background-position: center center;
+    }
+    .section{
+        width: 216px;
+        margin: 0px auto;
+    }
+   
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+        
+        <div class="section1 media">
+            <div class="section  ">
+
+                <h2>SWAGAT TO KARO HAMARA</h2>
+                <p>Umeed hai tum log mujhe bhule nhi hoge</p>
+            </div>
+                
+        </div>
+        <div class="section2 media">
+            <div class="section">
+
+                <h2>Main competition nahi karta </h2>
+                <p>Main khud ek level hoon</p>
+            </div>
+        </div>
+        <div class="section3 media">
+            <div class="section">
+
+                <h2>Main ajeeb nahi hoon</h2>
+                <p>Bas sabse alag hoon</p>
+            </div>
+        </div>
+        <div class="section4 media">
+            <div class="section">
+
+                <h2>Log mujhe samajh nahi paate</h2>
+                <p>Aur main unhe samajhne ki koshish bhi nahi karta</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
